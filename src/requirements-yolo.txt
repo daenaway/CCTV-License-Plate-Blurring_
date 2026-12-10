@@ -1,0 +1,15 @@
+-r requirements.txt
+torch==2.5.1
+torchvision==0.20.1
+matplotlib==3.9.2
+Pillow==11.0.0
+requests==2.32.3
+scipy==1.14.1
+tqdm==4.67.1
+protobuf==3.20.3
+tensorboard==2.18.0
+pandas==2.2.3
+seaborn==0.13.2
+ipython==8.30.0
+psutil==6.1.0
+thop==0.1.1.post2209072238

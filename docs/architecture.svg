@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="225" viewBox="0 0 1020 225" role="img" aria-labelledby="title description">
+  <title id="title">CCTV License Plate Blurring</title>
+  <desc id="description">Frame-by-frame video anonymization. Input video, Frame preprocessing, YOLOv7 detection, Region blur, Output video.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0l7 3.5L0 7z" fill="#7dd3fc"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, sans-serif; }
+      .label { font-size: 15px; font-weight: 700; fill: #f1f5f9; text-anchor: middle; }
+      .detail { font-size: 12px; fill: #bed3e8; text-anchor: middle; }
+      .edge { fill: none; stroke: #7dd3fc; stroke-width: 2; }
+    </style>
+  </defs>
+  <rect width="1020" height="225" rx="18" fill="#0f1d30"/>
+  <rect x="30" y="27" width="32" height="4" rx="2" fill="#67e8f9"/>
+  <text x="30" y="62" fill="#f1f5f9" font-size="28" font-weight="700">CCTV License Plate Blurring</text>
+  <text x="30" y="85" fill="#bed3e8" font-size="15">Frame-by-frame video anonymization</text>
+  <path d="M198 155H220" marker-end="url(#arrow)" class="edge"/>
+  <path d="M396 155H418" marker-end="url(#arrow)" class="edge"/>
+  <path d="M594 155H616" marker-end="url(#arrow)" class="edge"/>
+  <path d="M792 155H814" marker-end="url(#arrow)" class="edge"/>
+  <rect x="30" y="126" width="168" height="58" rx="9" fill="#182b42" stroke="#49627d"/>
+  <text x="114" y="150" class="label">Input video</text>
+  <text x="114" y="169" class="detail">OpenCV capture</text>
+  <rect x="228" y="126" width="168" height="58" rx="9" fill="#182b42" stroke="#49627d"/>
+  <text x="312" y="150" class="label">Frame preprocessing</text>
+  <text x="312" y="169" class="detail">Grayscale · resize</text>
+  <rect x="426" y="126" width="168" height="58" rx="9" fill="#164e63" stroke="#67e8f9"/>
+  <text x="510" y="150" class="label">YOLOv7 detection</text>
+  <text x="510" y="169" class="detail">License plate boxes</text>
+  <rect x="624" y="126" width="168" height="58" rx="9" fill="#182b42" stroke="#49627d"/>
+  <text x="708" y="150" class="label">Region blur</text>
+  <text x="708" y="169" class="detail">Restore box coordinates</text>
+  <rect x="822" y="126" width="168" height="58" rx="9" fill="#164e63" stroke="#67e8f9"/>
+  <text x="906" y="150" class="label">Output video</text>
+  <text x="906" y="169" class="detail">Encode processed frames</text>
+</svg>
